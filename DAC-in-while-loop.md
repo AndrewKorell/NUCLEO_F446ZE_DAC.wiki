@@ -54,6 +54,8 @@ calculated out values - these were stored in a uint16_t buffer with 32 values, o
 30 - 1258
 31 - 1642 
 
+![TEK0002](https://github.com/AndrewKorell/NUCLEO_F446ZE_DAC/assets/15695837/7dcdff03-6504-4d1f-ac5e-581672d2b659)
 
 
+![TEK0001](https://github.com/AndrewKorell/NUCLEO_F446ZE_DAC/assets/15695837/4d920897-006f-442d-ab68-849ae74620a2)
 
