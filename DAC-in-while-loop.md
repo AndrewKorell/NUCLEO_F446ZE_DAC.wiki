@@ -1,8 +1,10 @@
+I used AN3126 as a reference. 
+
 sudo code:
 before while
 
 1. set sample 1
-2. precalculate sections of y-sin(x) calculation (see Application note)
+2. precalculate sections of y-sin(x) calculation (see Application note)  temp_a=(2*Pi)/no_samples  and temp_b=(0xfff_1)/2
 3. set first out value to 2048
 4. set sample count to 32 
 
@@ -13,7 +15,7 @@ in while
 2. Start conversion.
 3. wait 1 tick
 4. if sample > no_samples set sample to 0
-5. update out value  
+5. update out value  (sin(x*tempa)+1) * temp_b
 
 ...
 this generates a 31.25Hz sinewave. 
