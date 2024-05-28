@@ -9,9 +9,26 @@
 
 Update_event = TIM_CLOK/((PSC+1)*(ARR+1)*(RCR+1))
 
-where: TIM_CLK = timer clock input, PSC=16-bit prescaler register, ARR=16/32-bit Autoreload Register, RCR=16-bit repeition counter 
+_where: TIM_CLK = timer clock input, PSC=16-bit prescaler register, ARR=16/32-bit Autoreload Register, RCR=16-bit repeition counter _
 
-Example: TiM_CLK=72MHz, Prescaler=1, Autoreload=65535, RCR=0, Update Event = 549.3Hz (see appnote for details) 
+_Example: TiM_CLK=72MHz, Prescaler=1, Autoreload=65535, RCR=0, Update Event = 549.3Hz (see appnote for details) _
+
+
+In this case the TIM_CLOK is 84MHz, PSC is 0, and RCR is 0. 
+
+The number of samples 16 (will probably be increased at some point). 
+ 
+If ARR is set to 3000. The result is a 1.75KHz wave form. If ARR is set to 261
+
+Note: ARR is htmi6.Init.Period in c code. 
+
+![TEK0001](https://github.com/AndrewKorell/NUCLEO_F446ZE_DAC/assets/15695837/bd2d117e-c115-4248-bee4-99f0dcc6b8bd)
+
+![TEK0002](https://github.com/AndrewKorell/NUCLEO_F446ZE_DAC/assets/15695837/81b03b6a-fb20-44a7-969c-5fdbfa29c32c)
+
+
+![image](https://github.com/AndrewKorell/NUCLEO_F446ZE_DAC/assets/15695837/a1b59278-a9f5-40b3-b081-51171e8aa057)
+
 
 # Hardware 
 
