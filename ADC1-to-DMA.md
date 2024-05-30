@@ -13,7 +13,7 @@ ADC_CLK = 84 / 4 = 21 MHz
 
 ADC_Conv_Time = 15 * (1/21MHz) = 0.71429us
 
-sample length = ADC_Conv_Time * 1024 = 731seconds
+sample length = ADC_Conv_Time * 1024 = 731ms
 
 
 
