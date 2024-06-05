@@ -1,12 +1,13 @@
+# Plan
+
+Add unit testing even though there isn't much to do.
+Add continuous integration and a Docker Container as well. 
+
 # The design pattern 
 
 We create two (or more) folders. One for code that it shared with the main project and one that will only contain unit tests. We create a separate build action that only accesses the shared code folder and the unit test folder. 
 
-folder      projects 
--- Core     (release, debug)
--- Drivers  (release, debug)
--- Custom   (release, debug, UnitTest)
--- Tests    (Unit Test)
+There should be some abstraction between HAL and the unit testable code 
 
 
 # one point of confusion
