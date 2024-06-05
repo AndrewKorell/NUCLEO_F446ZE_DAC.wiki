@@ -21,9 +21,12 @@ The STM32CubeIDE will pick up the gtest/gtest.h when you properly build and inst
 
 
 # References
+
 These are similar implementations that use different development environments. 
-Uses Cygwin
+
+## Uses Cygwin
+
 https://kleinembedded.com/unit-testing-in-stm32cubeide-with-googletest/
 
-Uses msys
+## Uses msys
 https://michael.kafarowski.com/blog/unit-testing-with-stm32cubeide/
