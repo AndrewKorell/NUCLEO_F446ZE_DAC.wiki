@@ -30,3 +30,8 @@ https://kleinembedded.com/unit-testing-in-stm32cubeide-with-googletest/
 
 ## Uses msys
 https://michael.kafarowski.com/blog/unit-testing-with-stm32cubeide/
+
+
+## details adding c files and testing embedded code 
+
+https://betterprogramming.pub/introduction-to-google-test-an-open-source-c-c-unit-testing-framework-ec517f4a22d2
