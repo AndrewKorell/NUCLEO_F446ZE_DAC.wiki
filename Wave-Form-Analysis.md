@@ -29,7 +29,9 @@ The beginning of the wave form is [1254, 2049, 2799 ] and I am looking to thrigg
 Let's consider [ a, b, c ]
 
 `if ( a < b < c ) rising edge, threshold_lo = c - ( c - b), threshold_hi = c + ( c - b )`
+
 `if ( a > b > c ) faling edge, threshold_lo = c - ( b - c), threshold_hi = c + ( b - c )`
+
 *raw values provide the convenience of not worrying about signed values.
 
 
@@ -38,12 +40,17 @@ Code Examples:
 
 
 `for(x = 0; x < size - 1; x++)`
+
 ` c = data[x]`
+
  `b = data[x-1]`
 
 `if ( rising edge ) `
+
   `if(c > threshold_hi and b < threshold_lo) then index = x`
+
 `if ( falling edge ) `
+
    `if(c < threshold_lo and b > threshold_hi) then index = x`
 
  
