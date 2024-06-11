@@ -45,13 +45,9 @@ Code Examples:
 
  `b = data[x-1]`
 
-`if ( rising edge ) `
+`Rising Edge: if(c > threshold_hi and b < threshold_lo) then index = x`
 
-  `if(c > threshold_hi and b < threshold_lo) then index = x`
-
-`if ( falling edge ) `
-
-   `if(c < threshold_lo and b > threshold_hi) then index = x`
+`Falling Edge: if(c < threshold_lo and b > threshold_hi) then index = x`
 
  
 
