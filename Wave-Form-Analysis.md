@@ -32,10 +32,19 @@ Let's consider [ a, b, c ]
 `if ( a > b > c ) faling edge, threshold_lo = c - ( b - c), threshold_hi = c + ( b - c )`
 *raw values provide the convenience of not worrying about signed values.
 
+
+
+Code Examples:
+
+
+`for(x = 0; x < size - 1; x++)`
+` c = data[x]`
+ `b = data[x-1]`
+
 `if ( rising edge ) `
-   `if(data[x] > threshold_hi and data[x-1] < threshold_lo) then index = X`
+  `if(c > threshold_hi and b < threshold_lo) then index = x`
 `if ( falling edge ) `
-   `if(data[x] < threshold_lo and data[x-1) > threshold_hi) then index = x`
+   `if(c < threshold_lo and b > threshold_hi) then index = x`
 
  
 
