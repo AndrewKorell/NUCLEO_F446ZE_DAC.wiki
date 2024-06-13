@@ -24,30 +24,13 @@ Example: [ 86, 512, 605, 1254, 2049, 2799, 3428, 3662, 4004, 4013, 4014, 3532, 2
 
 The end of wave form is [ 1256, 2039, 2825 ] and from this data we can establish that we have a rising edge. If we don't have a contiguous rise or fall we will go backward until we find one.  
 
-The beginning of the wave form is [1254, 2049, 2799 ] and I am looking to thrigger between [ 2039, 2839 ] and [ 2049, 2799 ] 
+The trigger point of the wave form is 2049 of [ 1254, 2049, 2799 ] and I've determined my threshold is 1250 
 
-Let's consider [ a, b, c ]
+1. Compare the two contiguous values to determine if we're on a rising or falling edge. 
+2. Is data[i] between data[i-1] and data[i+1] 
+3. if this is a trigger point is i greater than previous trigger i + 1 (buffer out double triggers)
 
-`if ( a < b < c ) rising edge, threshold_lo = c - ( c - b), threshold_hi = c + ( c - b )`
-
-`if ( a > b > c ) faling edge, threshold_lo = c - ( b - c), threshold_hi = c + ( b - c )`
-
-*raw values provide the convenience of not worrying about signed values.
-
-
-
-Code Examples:
-
-
-`for(x = 0; x < size - 1; x++)`
-
-` c = data[x]`
-
- `b = data[x-1]`
-
-`Rising Edge: if(c > threshold_hi and b < threshold_lo) then index = x`
-
-`Falling Edge: if(c < threshold_lo and b > threshold_hi) then index = x`
+Because we are sampling at a fairly low resolution it will can't rely on having a consistent spread of values. For instance from our first endge [ 1254, 2049, 2799 ] the 2799 value will also fall within our sample range of 1256 to 2825 from [1256, 2039, 2825 ].
 
  
 
