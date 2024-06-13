@@ -21,25 +21,25 @@ The STM32CubeIDE will pick up the gtest/gtest.h when you properly build and inst
 
 ## Google Test Runner in Cube IDE ##
 
-`Project `
-`+ Common `
-  `+ src `
-    `testables.c`
-    `sine_proc.c`
-  `+ inc `
-    `testables.h`
-    `wave_data.h`
-    `sine_proc.h  `
-  `CMakeList.txt`
-`+ Testing`
-  `test_main.cpp`
-`+ UnitTest `
-  `+ Common\src`
-    `subdir.mk`
-  `+ Testing`
-    `subdir.mk`
-  `makefile`
-  `sources.mk`
+Project
+   +Common+ 
+      +src+ 
+     testables.c
+     sine_proc.c
+  +  inc 
+     testables.h
+     wave_data.h
+    s ine_proc.h  
+   CMakeList.txt
++Testing
+   test_main.cpp
++  UnitTest 
+    +Common\src
+    subdir.mk
+    +Testing
+    subdir.mk
+  makefile
+  sources.mk
 
 Todo: The challange here is building running from the command line. The tests will build and run successfully with the STMCubeIDE. 
 
