@@ -44,4 +44,23 @@ Note: ARR is htmi6.Init.Period in c code.
 ![image](https://github.com/AndrewKorell/NUCLEO_F446ZE_DAC/assets/15695837/db711d5e-10d7-4420-bf10-7b3a021f9cbd)
 
 
+# Example #
+
+I generated  10KHz wave form from the DAC using a 32Bit wave form buffer and set the period to 261. (TODO add real math)
+
+
+![TEK0007](https://github.com/AndrewKorell/NUCLEO_F446ZE_DAC/assets/15695837/2c24cba1-7b51-4df4-97ba-e2753aa7915b)
+
+
+ADC Timing Values 
+| Prescale | PCLK2    |  ADC Conv Time | ADC Conv Cycles | Samples Per Period | Calc Period | Calc Frequency |
+|----------|----------|----------------|-----------------|--------------------|-------------|----------------|
+|   4      | 84000000 |   714.285ns    |      15         |  140 (from data)   |    100us    |    10KHz       |
+
+![image](https://github.com/AndrewKorell/NUCLEO_F446ZE_DAC/assets/15695837/584f8e86-6d40-4b6d-b370-3160278bac90)
+
+
+
+
+
 Reference: https://deepbluembedded.com/stm32-dac-sine-wave-generation-stm32-dac-dma-timer-example/
