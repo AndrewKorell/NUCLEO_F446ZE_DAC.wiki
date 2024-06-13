@@ -53,21 +53,21 @@ This is an option I explored for running GoogleTest in the pipeline. There is a 
 
 ### Folder Structure ### 
 
-`Project `
-`+ Common `
-  `+ src `
-    `testables.c`
-    `sine_proc.c`
-  `+ inc `
-    `testables.h`
-    `wave_data.h`
-    `sine_proc.h  `
-  `CMakeList.txt`
-`+ Testing`
-  `test_main.cpp`
-  `CMakeLIst.txt`
-`+ build <-- output for the cmake commands`
-CMakeLIst.txt 
+Project 
+    - [Common] 
+        - [src] 
+        - testables.c
+        - sine_proc.c
+   - [inc] 
+        - testables.h
+        - wave_data.h
+        - sine_proc.h  
+        - CMakeList.txt
+   - [Testing]
+        - test_main.cpp
+        - CMakeLIst.txt
+   - [build] <-- output for the cmake commands
+   - CMakeLIst.txt 
 
 Todo: This works for testing **testables** but fails when testing **sine_proc**. I am sure I am simply missing a compiler option.   
  
