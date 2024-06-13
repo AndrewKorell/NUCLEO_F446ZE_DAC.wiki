@@ -16,6 +16,18 @@ One thing that needs to be done is to ensure that we are sampling a symetrical c
 
 Instead of just grabbing the whole buffer, we will start samping the buffer on the same edge the data ends. 
 
+### Samples ###
+
+| Description | Max | Min | Mean | RMS  | Start | Stop |
+-------------------------------------------------------
+| Whole Wave  | 4020| 62  | 1461 | 2446 | 0     | 125  |
+| 2 Waves     | 4020| 62  | 2136 | 2682 | 11    | 67   |
+| 1 Wave      | 4020| 62  | 2151 | 2592 | 29    | 67   |
+| First Edge  | 4020| 62  | 2109 | 2552 | 11    | 123  |
+
+
+
+
 ### establishing edge trigger ###
 
 If you know oscillocopes the trigger is the voltage level where we begin sampling, or where time = 0. 
