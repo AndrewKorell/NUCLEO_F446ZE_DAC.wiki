@@ -32,6 +32,9 @@ The trigger point of the wave form is 2049 of [ 1254, 2049, 2799 ] and I've dete
 
 Because we are sampling at a fairly low resolution it will can't rely on having a consistent spread of values. For instance from our first endge [ 1254, 2049, 2799 ] the 2799 value will also fall within our sample range of 1256 to 2825 from [1256, 2039, 2825 ].
 
+![image](https://github.com/AndrewKorell/NUCLEO_F446ZE_DAC/assets/15695837/c9b8ec3a-4d28-4571-a5df-68eba19b3d29)
+
+
  
 
 
