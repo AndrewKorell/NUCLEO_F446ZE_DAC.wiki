@@ -21,12 +21,13 @@ The STM32CubeIDE will pick up the gtest/gtest.h when you properly build and inst
 
 ## Google Test Runner in Cube IDE ##
 
-Project
-   +Common+ 
-      +src+ 
-     testables.c
-     sine_proc.c
-  +  inc 
+- Project
+    - +Common+ 
+        - +src+ 
+        - testables.c
+        - sine_proc.c
+  
++  inc 
      testables.h
      wave_data.h
     s ine_proc.h  
