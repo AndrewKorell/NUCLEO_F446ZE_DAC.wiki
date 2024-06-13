@@ -57,7 +57,7 @@ Because we are sampling at a fairly low resolution it will can't rely on having 
 1. What if we have garbage or not a sine wave?
 2. What if we actually had a perfect sine wave?
 3. How do we avoid grabbing noise as the first last edge?
-
+4. Calculate Period and Frequency
 
 
 
