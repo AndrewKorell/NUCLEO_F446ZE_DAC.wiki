@@ -18,7 +18,7 @@ In this case the TIM_CLOK is 84MHz, PSC is 0, and RCR is 0.
 
 The number of samples 16 (will probably be increased at some point). 
  
-If ARR is set to 3000. The result is a 1.75KHz wave form. If ARR is set to 261 we get 10 KHz
+If ARR is set to 3000. The result is a 1.75KHz wave form. If ARR is set to 261 we get 20 KHz
 
 Note: ARR is htmi6.Init.Period in c code. 
 
