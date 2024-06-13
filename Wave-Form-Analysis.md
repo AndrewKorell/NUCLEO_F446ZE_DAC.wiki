@@ -19,7 +19,7 @@ Instead of just grabbing the whole buffer, we will start samping the buffer on t
 ### Samples ###
 
 | Description | Max | Min | Mean | RMS  | Start | Stop |
--------------------------------------------------------
+--------------|-----|-----|------|------|-------|------|
 | Whole Wave  | 4020| 62  | 1461 | 2446 | 0     | 125  |
 | 2 Waves     | 4020| 62  | 2136 | 2682 | 11    | 67   |
 | 1 Wave      | 4020| 62  | 2151 | 2592 | 29    | 67   |
