@@ -11,10 +11,11 @@ PCLK2 = 84MHz
 
 ADC_CLK = 84 / 4 = 21 MHz
 
-ADC_Conv_Time = 15 * (1/21MHz) = 0.71429us
+ADC_Conv_Time = (15) * (1/21MHz) = 6.19us
 
-sample length = ADC_Conv_Time * 1024 = 731ms
+Wave Example has 19 samples in a wave
 
+Wave Period = 19 * 6.19us = 
 
 
 
