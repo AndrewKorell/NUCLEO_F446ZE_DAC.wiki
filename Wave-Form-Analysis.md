@@ -25,6 +25,8 @@ Instead of just grabbing the whole buffer, we will start samping the buffer on t
 | 1 Wave      | 4020| 62  | 2151 | 2592 | 29    | 67   |
 | First Edge  | 4020| 62  | 2109 | 2552 | 11    | 123  |
 
+If this was a perfect sinewave we would have an RMS of (4020-62)*.707 = 2798 
+
 From these values you can see that simply grabbing the RMS of the dataset yields poor results. Individual waves and groups of waves yield better results. It may be more performative to collect 3 to 5 full waves in a sample instead of the 6 we have in this particular data set. 
 
 ![image](https://github.com/AndrewKorell/NUCLEO_F446ZE_DAC/assets/15695837/c6cca3f0-3cfd-4a26-b072-13dd06629356)
@@ -50,6 +52,12 @@ Because we are sampling at a fairly low resolution it will can't rely on having 
 
 
  
+## On the Todo List ##
+
+1. What if we have garbage or not a sine wave?
+2. What if we actually had a perfect sine wave?
+3. How do we avoid grabbing noise as the first last edge?
+
 
 
 
