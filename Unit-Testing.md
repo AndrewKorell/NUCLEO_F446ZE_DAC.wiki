@@ -41,6 +41,7 @@ The STM32CubeIDE will pick up the gtest/gtest.h when you properly build and inst
        - [Testing]
          - subdir.mk
    - makefile
+   - action.yml (used by Pipeline to install Google Test)
    - sources.mk
 
 Todo: The challange here is building running from the command line. The tests will build and run successfully with the STMCubeIDE. 
@@ -67,9 +68,8 @@ Project
         - test_main.cpp
         - CMakeLIst.txt
    - [build] <-- output for the cmake commands
-   - CMakeLIst.txt 
-
-Todo: This works for testing **testables** but fails when testing **sine_proc**. I am sure I am simply missing a compiler option.   
+   - action.yml (used by Pipeline to install Google Test)
+   - CMakeLIst.txt    
  
 
 # References
