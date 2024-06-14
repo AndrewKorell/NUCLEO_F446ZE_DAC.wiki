@@ -1,7 +1,7 @@
 # Plan
 
 Add unit testing even though there isn't much to do.
-Add continuous integration and a Docker Container as well. 
+Add continuous integration and a Docker Container if necessary. In terms of docker container I much prefer running the CMake. I will explore running the ubuntu and CMake environment in a container. First I have to fix my laptop which can't install Docker. 
 
 # The design pattern 
 
